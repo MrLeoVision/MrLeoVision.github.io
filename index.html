@@ -220,6 +220,125 @@ footer{padding:25px 7%;display:flex;justify-content:space-between;align-items:ce
   transform: translateY(-4px);
 }
 
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+
+  body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  header {
+    padding: 18px 6%;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    font-size: 11px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+    gap: 28px;
+  }
+
+  h1 {
+    font-size: 52px;
+  }
+
+  .hero-photo {
+    height: 320px;
+  }
+
+  section {
+    padding: 60px 7%;
+  }
+
+  .heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .work {
+    height: 190px;
+  }
+
+  .work span {
+    font-size: 16px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-photo {
+    height: 340px;
+  }
+
+  .monogram {
+    font-size: 75px;
+  }
+
+  .service {
+    grid-template-columns: 35px 1fr;
+    gap: 10px;
+  }
+
+  .service h3 {
+    font-size: 19px;
+  }
+
+  .service p {
+    grid-column: 2;
+    margin: 0;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review {
+    padding: 22px;
+  }
+
+  .contact {
+    padding: 75px 7%;
+  }
+
+  .contact .btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+  }
+
+  footer {
+    padding: 22px 7%;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .floating-whatsapp {
+    right: 14px;
+    bottom: 14px;
+    padding: 12px 17px;
+  }
+
+}
+
 </style>
 </head>
 <body>
