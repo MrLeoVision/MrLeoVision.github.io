@@ -635,6 +635,59 @@ style="width:100%;height:100%;object-fit:cover;">
   </div>
 </section>
 
+<section class="booking" id="booking">
+  <div class="heading">
+    <div>
+      <div class="tag">BOOK YOUR SESSION</div>
+      <h2>Let's plan your <em>shoot.</em></h2>
+    </div>
+    <p>Share your details and<br>let's create something beautiful.</p>
+  </div>
+
+  <form id="bookingForm" class="booking-form">
+
+    <div class="form-group">
+      <label for="clientName">Full Name *</label>
+      <input type="text" id="clientName" placeholder="Enter your name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="clientPhone">Mobile Number *</label>
+      <input type="tel" id="clientPhone" placeholder="Enter mobile number" pattern="[0-9]{10}" maxlength="10" required>
+    </div>
+
+    <div class="form-group">
+      <label for="clientEmail">Email Address (Optional)</label>
+      <input type="email" id="clientEmail" placeholder="Enter your email">
+    </div>
+
+    <div class="form-group">
+      <label for="shootType">Photography Type *</label>
+      <select id="shootType" required>
+        <option value="">Select Photography Type</option>
+        <option>Portrait Photography</option>
+        <option>Events & Celebrations</option>
+        <option>Family Photography</option>
+        <option>Creative Photography</option>
+        <option>Maternity & Baby Shoots</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="shootDate">Preferred Shoot Date</label>
+      <input type="date" id="shootDate">
+    </div>
+
+    <div class="form-group">
+      <label for="clientMessage">Your Message</label>
+      <textarea id="clientMessage" rows="4" placeholder="Tell me about your shoot..."></textarea>
+    </div>
+
+    <button type="submit" class="btn">SEND ENQUIRY ON WHATSAPP ↗</button>
+
+  </form>
+</section>
+
 <section class="faq" id="faq">
   <div class="heading">
     <div>
