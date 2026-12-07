@@ -134,6 +134,49 @@ footer{padding:25px 7%;display:flex;justify-content:space-between;align-items:ce
   }
 }
 
+/* Testimonials Section */
+.testimonials {
+  background: var(--bg);
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 38px;
+}
+
+.review {
+  padding: 28px;
+  border: 1px solid var(--line);
+  background: #eee8de;
+}
+
+.stars {
+  color: var(--accent);
+  letter-spacing: 3px;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.review p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.review h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  margin: 20px 0 0;
+}
+
+@media(max-width:650px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 </head>
 <body>
