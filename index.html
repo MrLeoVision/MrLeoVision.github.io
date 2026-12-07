@@ -886,6 +886,32 @@ document.addEventListener('keydown', (event) => {
 });
 </script>
 
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById('clientName').value.trim();
+  const phone = document.getElementById('clientPhone').value.trim();
+  const email = document.getElementById('clientEmail').value.trim();
+  const type = document.getElementById('shootType').value;
+  const date = document.getElementById('shootDate').value;
+  const message = document.getElementById('clientMessage').value.trim();
+
+  const whatsappMessage =
+    "Hello MrLeoVision! I would like to enquire about a photography shoot.\n\n" +
+    "Name: " + name + "\n" +
+    "Mobile: " + phone + "\n" +
+    "Email: " + (email || "Not provided") + "\n" +
+    "Photography Type: " + type + "\n" +
+    "Preferred Date: " + (date || "Not decided") + "\n" +
+    "Message: " + (message || "Not provided");
+
+  const whatsappURL = "https://wa.me/918180013851?text=" + encodeURIComponent(whatsappMessage);
+
+  window.open(whatsappURL, "_blank");
+});
+</script>
+
 </body>
   </html>
   
