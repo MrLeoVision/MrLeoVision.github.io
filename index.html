@@ -39,6 +39,30 @@ h2{font-size:clamp(40px,5vw,62px);margin:15px 0}
 .work:nth-child(5){background:#c2b3a1}
 .work:nth-child(6){background:#968a7b}
 .work span{font:20px 'Playfair Display';text-shadow:0 1px 5px #555}
+
+.work img{
+  transition:transform .6s ease;
+}
+
+.work:hover img{
+  transform:scale(1.06);
+}
+
+.work::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    transparent 45%,
+    rgba(0,0,0,.55)
+  );
+  pointer-events:none;
+}
+
+.work span{
+  z-index:2;
+}
+    
 .note{font-size:11px;color:var(--muted);line-height:1.8;margin-top:20px}
 .about{background:#e9e2d7;display:grid;grid-template-columns:1fr 1.5fr;gap:50px;align-items:center}
 .monogram{font:100px 'Playfair Display';color:#c4b5a3}
