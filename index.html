@@ -597,6 +597,66 @@ style="width:100%;height:100%;object-fit:cover;">
   WhatsApp
 </a>
 
+<script>
+const galleryImages = Array.from(
+  document.querySelectorAll('.gallery .work img')
+);
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+const closeButton = document.getElementById('lightboxClose');
+const prevButton = document.getElementById('lightboxPrev');
+const nextButton = document.getElementById('lightboxNext');
+
+let currentImageIndex = 0;
+
+function showImage(index) {
+  currentImageIndex = (index + galleryImages.length) % galleryImages.length;
+  lightboxImage.src = galleryImages[currentImageIndex].src;
+  lightboxImage.alt = galleryImages[currentImageIndex].alt;
+}
+
+function openLightbox(index) {
+  showImage(index);
+  lightbox.classList.add('active');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+galleryImages.forEach((img, index) => {
+  img.style.cursor = 'zoom-in';
+  img.addEventListener('click', () => openLightbox(index));
+});
+
+closeButton.addEventListener('click', closeLightbox);
+
+prevButton.addEventListener('click', () => {
+  showImage(currentImageIndex - 1);
+});
+
+nextButton.addEventListener('click', () => {
+  showImage(currentImageIndex + 1);
+});
+
+lightbox.addEventListener('click', (event) => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', (event) => {
+  if (!lightbox.classList.contains('active')) return;
+
+  if (event.key === 'Escape') closeLightbox();
+  if (event.key === 'ArrowRight') showImage(currentImageIndex + 1);
+  if (event.key === 'ArrowLeft') showImage(currentImageIndex - 1);
+});
+</script>
+
 </body>
   </html>
   
