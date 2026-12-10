@@ -790,6 +790,7 @@ style="width:100%;height:100%;object-fit:cover;">
   </div>
 </section>
 
+
 <section class="booking" id="booking">
   <div class="heading">
     <div>
@@ -799,49 +800,21 @@ style="width:100%;height:100%;object-fit:cover;">
     <p>Share your details and<br>let's create something beautiful.</p>
   </div>
 
-  <form id="bookingForm" class="booking-form">
-
-    <div class="form-group">
-      <label for="clientName">Full Name *</label>
-      <input type="text" id="clientName" placeholder="Enter your name" required>
-    </div>
-
-    <div class="form-group">
-      <label for="clientPhone">Mobile Number *</label>
-      <input type="tel" id="clientPhone" placeholder="Enter mobile number" pattern="[0-9]{10}" maxlength="10" required>
-    </div>
-
-    <div class="form-group">
-      <label for="clientEmail">Email Address (Optional)</label>
-      <input type="email" id="clientEmail" placeholder="Enter your email">
-    </div>
-
-    <div class="form-group">
-      <label for="shootType">Photography Type *</label>
-      <select id="shootType" required>
-        <option value="">Select Photography Type</option>
-        <option>Portrait Photography</option>
-        <option>Events & Celebrations</option>
-        <option>Family Photography</option>
-        <option>Creative Photography</option>
-        <option>Maternity & Baby Shoots</option>
-      </select>
-    </div>
-
-    <div class="form-group">
-      <label for="shootDate">Preferred Shoot Date</label>
-      <input type="date" id="shootDate">
-    </div>
-
-    <div class="form-group">
-      <label for="clientMessage">Your Message</label>
-      <textarea id="clientMessage" rows="4" placeholder="Tell me about your shoot..."></textarea>
-    </div>
-
-    <button type="submit" class="btn">SEND ENQUIRY ON WHATSAPP ↗</button>
-
-  </form>
+  <div style="max-width:760px;margin:40px auto 0;">
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLSeacIBbiqC9n-H1dXllZzgwSRmRA5UEitALZil9FMixQqrN2w/viewform?embedded=true"
+      width="100%"
+      height="1100"
+      frameborder="0"
+      marginheight="0"
+      marginwidth="0"
+      title="MrLeoVision Booking Enquiry Form"
+      style="border:0;border-radius:12px;background:transparent;">
+      Loading…
+    </iframe>
+  </div>
 </section>
+
 
 <section class="faq" id="faq">
   <div class="heading">
@@ -962,32 +935,6 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') closeLightbox();
   if (event.key === 'ArrowRight') showImage(currentImageIndex + 1);
   if (event.key === 'ArrowLeft') showImage(currentImageIndex - 1);
-});
-</script>
-
-<script>
-document.getElementById('bookingForm').addEventListener('submit', function(event) {
-  event.preventDefault();
-
-  const name = document.getElementById('clientName').value.trim();
-  const phone = document.getElementById('clientPhone').value.trim();
-  const email = document.getElementById('clientEmail').value.trim();
-  const type = document.getElementById('shootType').value;
-  const date = document.getElementById('shootDate').value;
-  const message = document.getElementById('clientMessage').value.trim();
-
-  const whatsappMessage =
-    "Hello MrLeoVision! I would like to enquire about a photography shoot.\n\n" +
-    "Name: " + name + "\n" +
-    "Mobile: " + phone + "\n" +
-    "Email: " + (email || "Not provided") + "\n" +
-    "Photography Type: " + type + "\n" +
-    "Preferred Date: " + (date || "Not decided") + "\n" +
-    "Message: " + (message || "Not provided");
-
-  const whatsappURL = "https://wa.me/918180013851?text=" + encodeURIComponent(whatsappMessage);
-
-  window.open(whatsappURL, "_blank");
 });
 </script>
 
